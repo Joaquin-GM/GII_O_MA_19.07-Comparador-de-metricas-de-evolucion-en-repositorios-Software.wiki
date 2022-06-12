@@ -24,7 +24,7 @@ The aplication takes repositories as input and calculates evolution metrics usin
         1.  [IC1 - total number of jobs executed](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Metric:-IC1-Total-Number-of-jobs)
         1.  [IC2 - number of jobs executed last year](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Metric:-IC2-number-of-jobs-executed-last-year)
         1.  [IC3 - number of executed job types](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Metric:-IC3-Total-Number-of-job-types)
-        1.  [DC1 - total number of releases](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Metric:-IC1-Total-number-of-releases)
+        1.  [DC1 - total number of releases](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Metric:-DC1-Total-number-of-releases)
         1.  [DC2  -number of releases released last year](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Metric:-DC2-Number-of-releases-released-last-year)
 1. [Usage requirements](url)
 1. [Setting up the app](url)

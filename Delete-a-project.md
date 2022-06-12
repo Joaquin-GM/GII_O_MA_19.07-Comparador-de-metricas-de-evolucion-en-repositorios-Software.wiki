@@ -1,0 +1,2 @@
+To delete a project, simply identify it in the table and click on the corresponding garbage icon 
+![image](https://user-images.githubusercontent.com/33705076/173255131-e614aef0-6b30-489a-8bc6-196346490af3.png), located at the left of the table. TAKE CARE: NO confirmation is requested.

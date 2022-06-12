@@ -1,0 +1,15 @@
+In addition to the concepts, you must understand the metrics that are calculated in the application and know how to interpret them. The metrics come from the Master Thesis entitled *[sPACE: Software Project Assessment in the Course of Evolution](https://www.inf.usi.ch/jazayeri/docs/Thesis_Jacek_Ratzinger.pdf)* (Ratzinger, 2007).
+
+*  [I1 - Total number of issues](url)
+*  [I2 - Commits per issue](url)
+*  [I3 - Percentage of closed issues](url)
+*  [TI1 - Average of days to close an issue](url)
+*  [TC1 - Average of days between commits](url)
+*  [TC2 - Days between the first and the last commit](url)
+*  [TC3 - Change Activity Range](url)
+*  [C1 - Peak Change Count](url)
+*  [IC1 - total number of jobs executed](url)
+*  [IC2 - number of jobs executed last year](url)
+*  [IC3 - number of executed job types](url)
+*  [DC1 - total number of releases](url)
+*  [DC2  -number of releases released last year](url)

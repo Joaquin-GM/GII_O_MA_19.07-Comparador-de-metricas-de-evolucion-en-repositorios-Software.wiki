@@ -9,9 +9,7 @@ Java application developed using the Vaadin framework that takes as input a set 
 The aplication takes repositories as input and calculates evolution metrics using the statistical calculation of quartiles. These metrics can be used to compare process.
 
 ## Index
-1.  [Usage requirements](url)
-
-1.  [Fundamental concepts ](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Fundamental-concepts)
+1.  [Fundamental concepts](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Fundamental-concepts)
     1.  [Metrics](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Metrics)
         1.  [I1 - Total number of issues](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Metric:-I1-Total-number-of-issues)
         1.  [I2 - Commits per issue](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Metric:-I2-Commits-per-issue)
@@ -26,12 +24,12 @@ The aplication takes repositories as input and calculates evolution metrics usin
         1.  [IC3 - number of executed job types](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Metric:-IC3-Total-Number-of-job-types)
         1.  [DC1 - total number of releases](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Metric:-DC1-Total-number-of-releases)
         1.  [DC2  -number of releases released last year](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Metric:-DC2-Number-of-releases-released-last-year)
-1. [Usage requirements](url)
-1. [Setting up the app](url)
-1. [Application startup: Establish connections](url)
-1. [Main screen](url)
-    1. [Change connections](url)
-    1. [Help button](url)
+1.  [Usage requirements](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Usage-requirements)
+1. [Running the app](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Running-the-app)
+1. [Application startup: Stablish connections](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Application-startup)
+1. [Main screen](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Main-screen)
+    1. [Change connections](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Change-connections)
+    1. [Help button](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Help-button)
     1. [List of projects](url)
     1. [Add a project](url)
     1. [Delete a project](url)

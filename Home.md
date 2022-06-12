@@ -26,7 +26,7 @@ The aplication takes repositories as input and calculates evolution metrics usin
         1.  [DC2  -number of releases released last year](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Metric:-DC2-Number-of-releases-released-last-year)
 1.  [Usage requirements](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Usage-requirements)
 1. [Running the app](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Running-the-app)
-1. [Application startup: Stablish connections](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Application-startup)
+1. [Application startup: Stablish connections](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Application-startup:-Stablish-connections)
 1. [Main screen](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Main-screen)
     1. [Change connections](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Change-connections)
     1. [Help button](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Help-button)

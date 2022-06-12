@@ -11,5 +11,5 @@ In addition to the concepts, you must understand the metrics that are calculated
 *  [IC1 - total number of jobs executed](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Metric:-IC1-Total-Number-of-jobs)
 *  [IC2 - number of jobs executed last year](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Metric:-IC2-number-of-jobs-executed-last-year)
 *  [IC3 - number of executed job types](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Metric:-IC3-Total-Number-of-job-types)
-*  [DC1 - total number of releases](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Metric:-IC1-Total-number-of-releases)
+*  [DC1 - total number of releases](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Metric:-DC1-Total-number-of-releases)
 *  [DC2  -number of releases released last year](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/wiki/Metric:-DC2-Number-of-releases-released-last-year)

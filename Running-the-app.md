@@ -1,0 +1,3 @@
+As it is a web application, it does not require installation. It is only necessary to deploy the application on a server (the WAR file target/evolution-metrics-gauge-[version].war that is generated when running mvn install or that is published in the [releases](https://github.com/Joaquin-GM/GII_O_MA_19.07-Comparador-de-metricas-de-evolucion-en-repositorios-Software/releases) of the project).
+
+We also have available a deployed version in [Heroku](https://evolution-metrics-v2.herokuapp.com/).

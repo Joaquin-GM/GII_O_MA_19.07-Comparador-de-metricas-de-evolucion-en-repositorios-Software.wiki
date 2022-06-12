@@ -3,4 +3,6 @@ It can be exported to an `.emr` file for later importation or in a `.csv` file. 
 
 ![image](https://user-images.githubusercontent.com/33705076/173255336-e6be153d-8292-40e4-9bf5-e05745b56f05.png)
 
+![image](https://user-images.githubusercontent.com/33705076/173255386-66489ebb-669b-4a16-aa62-98433dc170dc.png)
+
 Just click on "Download" to chose the file name and download the file.
